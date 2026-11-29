@@ -34,13 +34,11 @@ for i in range(n):
     if found:
         break
     for j in range(i + 1, n):
-
         if numbers[i] + numbers[j] == target:
             result = f"{numbers[i]} + {numbers[j]} = {target}"
             indexes.append(i)
             indexes.append(j)
             found = True
-
 
 if result:
     print(result)

@@ -25,7 +25,7 @@ The goal is to make these exercises useful beyond their author: read a problem, 
 | 05 | [Count Frequencies](Day5/README.md) | Lists, counting, parallel lists | Beginner | Completed |
 | 06 | [Two Sum: First Matching Pair](Day6/README.md) | Nested loops, indices | Beginner | Completed |
 | 07 | [First Non-Repeating Character](Day7/README.md) | Strings, dictionaries, hashing | Beginner | Completed |
-| 08 | [Two Sum: Hash Map Approach](#day-08-upcoming) | Hash maps, lookup | Intermediate | Upcoming |
+| 08 | [Two Sum: Optimized Using a Dictionary (Hash Map)](Day8/README.md) | Dictionaries, hash maps, lookup | Intermediate | Completed |
 
 ## Quick navigation
 
@@ -47,7 +47,7 @@ Contributions are welcome from beginners and experienced developers. You can pro
 ## Repository structure
 
 ```text
-Day1/ ... Day7/       Daily problem guide and original Python solution
+Day1/ ... Day8/       Daily problem guide and original Python solution
 DayN/solutions/       Optional community implementations
 docs/                 Roadmap, topic index, and learning resources
 .github/              Issue and pull request templates
@@ -57,7 +57,7 @@ Each existing day has a problem-first guide next to the original script. The ori
 
 ## Learning roadmap
 
-The current sequence moves from list traversal and comparisons into strings, duplicate detection, counting, pair search, and dictionary-based character counting. The next planned exercise is a hash-map version of Two Sum. See the [roadmap](docs/learning-roadmap.md) for the progression and possible next topics.
+The current sequence moves from list traversal and comparisons into strings, duplicate detection, counting, pair search, and dictionary-based lookup. Day 08 revisits Two Sum with a hash map. See the [roadmap](docs/learning-roadmap.md) for the progression and possible next topics.
 
 ## Technologies
 
@@ -66,12 +66,6 @@ The current sequence moves from list traversal and comparisons into strings, dup
 
 ## Future direction
 
-The repository will grow as new problems are practiced and documented. Possible next steps include a hash-map Two Sum exercise, more alternative implementations, and broader coverage of common data structures and algorithms. New entries should keep the same problem-first format and preserve the honest record of how the solutions developed.
-
-## Day 08 — Upcoming
-
-The planned next challenge is an optimized Two Sum implementation using a hash map. It is listed as upcoming and has no solution or problem guide yet.
-
----
+The repository will grow as new problems are practiced and documented. Possible next steps include more alternative implementations and broader coverage of common data structures and algorithms. New entries should keep the same problem-first format and preserve the honest record of how the solutions developed.
 
 This is a learning journal: clear reasoning, useful feedback, and steady practice matter as much as a polished final answer.

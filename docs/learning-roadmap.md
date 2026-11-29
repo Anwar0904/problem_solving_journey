@@ -1,6 +1,6 @@
 # Learning Roadmap
 
-The sequence follows the repository's actual practice history. The first seven entries are present; later topics are ideas, not completed work.
+The sequence follows the repository's actual practice history. The first eight entries are present; later topics are ideas, not completed work.
 
 ## Completed entries
 
@@ -13,10 +13,11 @@ The sequence follows the repository's actual practice history. The first seven e
 | [05](../Day5/README.md) | Count frequencies | Associate each distinct value with its occurrence count. |
 | [06](../Day6/README.md) | Two Sum, nested-loop search | Check pairs of distinct positions until a match is found. |
 | [07](../Day7/README.md) | First non-repeating character | Count normalized characters, then scan in input order. |
+| [08](../Day8/README.md) | Two Sum, dictionary lookup | Store visited numbers and their indices to find a complement in one pass. |
 
 ## Planned next
 
-- **Day 08 — Two Sum with a hash map** (upcoming): revisit Day 6 and explore a different time/space trade-off. No implementation has been added yet.
+- No next daily challenge is listed yet.
 
 ## Possible later topics
 
