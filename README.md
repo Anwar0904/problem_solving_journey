@@ -26,6 +26,7 @@ The goal is to make these exercises useful beyond their author: read a problem, 
 | 06 | [Two Sum: First Matching Pair](Day6/README.md) | Nested loops, indices | Beginner | Completed |
 | 07 | [First Non-Repeating Character](Day7/README.md) | Strings, dictionaries, hashing | Beginner | Completed |
 | 08 | [Two Sum: Optimized Using a Dictionary (Hash Map)](Day8/README.md) | Dictionaries, hash maps, lookup | Intermediate | Completed |
+| 09 | [Valid Parentheses](Day9/README.md) | Stack, LIFO | Easy–Intermediate | Completed |
 
 ## Quick navigation
 
@@ -47,7 +48,7 @@ Contributions are welcome from beginners and experienced developers. You can pro
 ## Repository structure
 
 ```text
-Day1/ ... Day8/       Daily problem guide and original Python solution
+Day1/ ... Day9/       Daily problem guide and original Python solution
 DayN/solutions/       Optional community implementations
 docs/                 Roadmap, topic index, and learning resources
 .github/              Issue and pull request templates
