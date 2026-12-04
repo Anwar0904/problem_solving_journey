@@ -28,6 +28,7 @@ The goal is to make these exercises useful beyond their author: read a problem, 
 | 08 | [Two Sum: Optimized Using a Dictionary (Hash Map)](Day8/README.md) | Dictionaries, hash maps, lookup | Intermediate | Completed |
 | 09 | [Valid Parentheses](Day9/README.md) | Stack, LIFO | Easy–Intermediate | Completed |
 | 10 | [Binary Search](Day10/README.md) · [Python solution](Day10/binarySearch.py) | Arrays/lists, binary search, searching algorithms, time complexity | Easy | Completed |
+| 11 | [Remove Duplicates from a Sorted List](Day11/README.md#problem-1-remove-duplicates-from-a-sorted-list) · [Move Zeros to the End](Day11/README.md#problem-2-move-zeros-to-the-end) · [Subarray Sum Equals K](Day11/README.md#problem-3-subarray-sum-equals-k) | Two pointers, nested loops, running sum, continuous subarrays | Easy | Completed |
 
 ## Quick navigation
 
@@ -49,7 +50,7 @@ Contributions are welcome from beginners and experienced developers. You can pro
 ## Repository structure
 
 ```text
-Day1/ ... Day10/      Daily problem guide and original Python solution
+Day1/ ... Day11/      Daily problem guide and original Python solution
 DayN/solutions/       Optional community implementations
 docs/                 Roadmap, topic index, and learning resources
 .github/              Issue and pull request templates
